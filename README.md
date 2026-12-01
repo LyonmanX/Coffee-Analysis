@@ -4,6 +4,8 @@ the best coffees apart, and how much of a coffee's score can be predicted from w
 
 **Team:** Bryan Larison • Gina Fuller • Alexandra Hagen • Garrett Williford
 
+**[View the live interactive dashboard on Tableau Public →](https://public.tableau.com/app/profile/bryan.larison/viz/WhatBrewsaWinningCup/CoffeeDash)**
+
 | File | What it is |
 |---|---|
 | `Coffee_Analysis.ipynb` | Full analysis: cleaning, statistical tests, models |
@@ -18,6 +20,8 @@ the best coffees apart, and how much of a coffee's score can be predicted from w
 ## Interactive Tableau dashboard
 A one-page dashboard of the findings: KPI tiles, a world map of average scores, the traits that separate the top 10%,
 score by farm altitude, and a country ranking. Clicking a country on the map filters the other charts.
+
+**Live version:** [What Brews a Winning Cup? on Tableau Public](https://public.tableau.com/app/profile/bryan.larison/viz/WhatBrewsaWinningCup/CoffeeDash)
 
 | File | What it is |
 |---|---|
